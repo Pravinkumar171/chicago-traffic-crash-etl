@@ -10,7 +10,7 @@ This project is an ETL (Extract, Transform, Load) pipeline that processes Chicag
 
 ## Tech Stack
 
-* **Language:** Python 3.x
+* **Language:** Python 3.10
 
 * **Libraries:** Pandas (Transformation), SQLAlchemy 2.0 (ORM/Load), Psycopg2 (Database Driver)
 
@@ -42,11 +42,11 @@ This project is an ETL (Extract, Transform, Load) pipeline that processes Chicag
 
 
 
-\## Features
+## Features
 
-\* \*\*Schema Integrity:\*\* Enforces Primary Keys and specific SQL data types.
+* **Schema Integrity:** Enforces Primary Keys and specific SQL data types.
+  
+* **Date Normalization:** Converts string-based dates to SQL Timestamps.
 
-\* \*\*Date Normalization:\*\* Converts string-based dates to SQL Timestamps.
-
-\* \*\*Error Handling:\*\* Managed Unique Key violations and NaT (missing) values.
+* **Error Handling:** Managed Unique Key violations and NaT (missing) values.
 
