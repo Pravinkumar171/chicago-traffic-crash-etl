@@ -1,44 +1,44 @@
-**Chicago Traffic Crash ETL Pipeline**
+# Chicago Traffic Crash ETL Pipeline**
 
 
 
-\## Project Overview
+## Project Overview
 
-This project is an ETL (Extract, Transform, Load) pipeline that processes Chicago traffic crash data and migrates it into a structured PostgreSQL database. It utilizes \*\*SQLAlchemy 2.0\*\* and \*\*Pandas\*\* to handle a complex 65-column schema.
-
-
-
-\## Tech Stack
-
-\* \*\*Language:\*\* Python 3.x
-
-\* \*\*Libraries:\*\* Pandas (Transformation), SQLAlchemy 2.0 (ORM/Load), Psycopg2 (Database Driver)
-
-\* \*\*Database:\*\* PostgreSQL
-
-\* \*\*Tooling:\*\* Jupyter Notebook (Initial EDA), pgAdmin (Verification)
+This project is an ETL (Extract, Transform, Load) pipeline that processes Chicago traffic crash data and migrates it into a structured PostgreSQL database. It utilizes **SQLAlchemy 2.0** and **Pandas** to handle a complex 65-column schema.
 
 
 
-\## Project Structure
+## Tech Stack
 
-\* `Transformation.ipynb`: Initial data cleaning and type conversion.
+* **Language:** Python 3.x
 
-\* `models.py`: Declarative base and `CrashRecord` class mapping 65 columns.
+* **Libraries:** Pandas (Transformation), SQLAlchemy 2.0 (ORM/Load), Psycopg2 (Database Driver)
 
-\* `load\_data.py`: Automation script to load cleaned data into PostgreSQL.
+* **Database:** PostgreSQL
 
-\* `requirements.txt`: Python dependencies.
+* **Tooling:** Jupyter Notebook (Initial EDA), pgAdmin (Verification)
 
 
 
-\## How to Run
+## Project Structure
 
-1\. Install dependencies: `pip install -r requirements.txt`
+* `Transformation.ipynb`: Initial data cleaning and type conversion.
 
-2\. Configure your `.env` file with your PostgreSQL connection string.
+* `models.py`: Declarative base and `CrashRecord` class mapping 65 columns.
 
-3\. Run the load script: `python load\_data.py`
+* `load\_data.py`: Automation script to load cleaned data into PostgreSQL.
+
+* `requirements.txt`: Python dependencies.
+
+
+
+## How to Run
+
+1. Install dependencies: `pip install -r requirements.txt`
+
+2. Configure your `.env` file with your PostgreSQL connection string.
+
+3. Run the load script: `python load\_data.py`
 
 
 
